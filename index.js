@@ -4,24 +4,9 @@ let hasBlackJack = false
 let isAlive = false
 let message = ""
 
-let player = {
-    name : "Emilian",
-    chips : 100,
-    // a function inside an object it is called method
-    // exemple: function sayHello() {
-    //     console.log("Hi baby!");
-        
-    // }
-}
-
-// player.exemple()
-
 let messageEl = document.getElementById("message-el")
 let sumEl = document.getElementById("sum-el")
 let cardsEl = document.getElementById("cards-el")
-let playerEl = document.getElementById("player-el")
-
-playerEl.textContent = player.name + ": $" + player.chips
 
 function getRandomCard() {
     let randomNumber = Math.floor(Math.random()*13) + 1
