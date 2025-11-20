@@ -1,0 +1,48 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-image: url("./casino.jpg");
+    background-size: cover;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: whitesmoke;
+    text-shadow: 0 0 1px #000;
+    background-color: rgba(0, 0, 0, 0.638);
+}
+
+h1 {
+    color: goldenrod;
+    font-size: 3rem;
+}
+
+#message-el {
+    font-style: italic;
+}
+
+p {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+button {
+    color: #016f32;
+    width: 150px;
+    background: goldenrod;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 2px;
+    margin: 2px;
+}
